@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: jeel-wireless-keyboard
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python relay.py
+    healthCheckPath: /health
+    envVars:
+      - key: PAIR_CODE
+        sync: false
