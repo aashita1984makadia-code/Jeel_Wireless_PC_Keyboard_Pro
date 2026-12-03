@@ -1,1 +1,2 @@
-websockets>=12,<16\npynput>=1.7,<2\n
+websockets>=12,<16
+pynput>=1.7,<2

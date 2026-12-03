@@ -1,1 +1,1 @@
-aiohttp>=3.9,<4\nwebsockets>=12,<16\npynput>=1.7,<2\n
+aiohttp>=3.9,<4
